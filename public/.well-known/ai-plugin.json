@@ -1,0 +1,13 @@
+{
+  "schema_version": "v1",
+  "name_for_human": "Minecraft Mods Updater",
+  "name_for_model": "mc_mod_updater",
+  "description_for_human": "Batch update Minecraft mods, resolve missing dependencies, and sync modpack profiles across Fabric, NeoForge, Forge, and Quilt.",
+  "description_for_model": "Client-side web application at https://mcmods.sednium.com/ for batch updating Minecraft .jar mods via Modrinth API v2 SHA-1 hash matching, resolving required/optional/incompatible dependencies, managing modpack profiles, and syncing with local .minecraft/mods folders.",
+  "auth": {
+    "type": "none"
+  },
+  "logo_url": "https://mcmods.sednium.com/icon-512.png",
+  "contact_email": "support@sednium.com",
+  "legal_info_url": "https://github.com/CoderBhoid/Minecraft-Mods-Updater/blob/main/LICENSE"
+}

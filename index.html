@@ -4,23 +4,27 @@
 <head>
   <meta charset="UTF-8" />
   <link rel="icon" type="image/svg+xml" href="/icon.svg" />
-  <link rel="alternate icon" href="/icon.svg" />
-  <link rel="apple-touch-icon" href="/icon.svg" />
+  <link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png" />
+  <link rel="apple-touch-icon" href="/icon-192.png" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
   <!-- Primary Meta Tags -->
-  <title>Minecraft Mod Updater — Batch Update & Dependency Resolver | Sednium</title>
-  <meta name="title" content="Minecraft Mod Updater — Batch Update & Dependency Resolver | Sednium" />
+  <title>Minecraft Mod Updater — Batch Update &amp; Dependencies</title>
+  <meta name="title" content="Minecraft Mod Updater — Batch Update &amp; Dependencies" />
   <meta name="description"
-    content="Batch update Minecraft mods in seconds. Auto-detect versions, resolve missing dependencies, and download JARs for Fabric, Forge, & NeoForge. Free & instant ✓" />
+    content="Batch update Minecraft mods in seconds. Auto-detect versions, resolve missing dependencies &amp; sync JARs for Fabric, Forge, &amp; NeoForge. Free &amp; private ✓" />
   <meta name="keywords"
-    content="minecraft mod updater, update minecraft mods, modrinth updater, fabric mod updater, forge mod updater, neoforge mod updater, minecraft mod dependencies, batch mod updater, minecraft mods" />
+    content="minecraft mod updater, update minecraft mods, modrinth updater, fabric mod updater, forge mod updater, neoforge mod updater, quilt mod updater, minecraft mod dependencies, batch mod updater" />
   <meta name="author" content="Sednium" />
   <meta name="publisher" content="Sednium" />
   <meta name="application-name" content="MC Mod Updater" />
   <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
   <link rel="canonical" href="https://mcmods.sednium.com/" />
   <link rel="manifest" href="/manifest.json" />
+  <link rel="sitemap" type="application/xml" title="Sitemap" href="/sitemap.xml" />
+  <link rel="alternate" type="text/plain" title="LLMs.txt" href="/llms.txt" />
+  <link rel="alternate" type="text/plain" title="LLMs Full Reference" href="/llms-full.txt" />
+  <link rel="author" href="/humans.txt" />
 
   <!-- Mobile & PWA Theme -->
   <meta name="theme-color" content="#1bd96a" />
@@ -42,20 +46,24 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://mcmods.sednium.com/" />
   <meta property="og:site_name" content="MC Mod Updater by Sednium" />
-  <meta property="og:title" content="Minecraft Mod Updater — Batch Update & Dependency Resolver" />
+  <meta property="og:title" content="Minecraft Mod Updater — Batch Update &amp; Dependencies" />
   <meta property="og:description"
-    content="Batch update Minecraft mods in seconds. Auto-detect versions, resolve missing dependencies, and download JARs for Fabric, Forge, & NeoForge." />
-  <meta property="og:image" content="https://mcmods.sednium.com/icon.svg" />
-  <meta property="og:image:alt" content="Minecraft Mods Updater Logo" />
+    content="Batch update Minecraft mods in seconds. Auto-detect versions, resolve missing dependencies &amp; sync JARs for Fabric, Forge, &amp; NeoForge." />
+  <meta property="og:image" content="https://mcmods.sednium.com/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:type" content="image/png" />
+  <meta property="og:image:alt" content="Minecraft Mods Updater — Batch Update &amp; Dependency Resolver" />
   <meta property="og:locale" content="en_US" />
 
   <!-- Twitter / X -->
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:url" content="https://mcmods.sednium.com/" />
-  <meta name="twitter:title" content="Minecraft Mod Updater — Batch Update & Dependency Resolver" />
+  <meta name="twitter:title" content="Minecraft Mod Updater — Batch Update &amp; Dependencies" />
   <meta name="twitter:description"
-    content="Batch update Minecraft mods in seconds. Auto-detect versions, resolve missing dependencies, and download JARs for Fabric, Forge, & NeoForge." />
-  <meta name="twitter:image" content="https://mcmods.sednium.com/icon.svg" />
+    content="Batch update Minecraft mods in seconds. Auto-detect versions, resolve missing dependencies &amp; sync JARs for Fabric, Forge, &amp; NeoForge." />
+  <meta name="twitter:image" content="https://mcmods.sednium.com/og-image.png" />
+  <meta name="twitter:image:alt" content="Minecraft Mods Updater — Batch Update &amp; Dependency Resolver" />
   <meta name="twitter:creator" content="@Sednium" />
 
   <!-- JSON-LD Structured Data for Search Engines & LLMs -->
@@ -64,13 +72,36 @@
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://mcmods.sednium.com/#website",
+        "url": "https://mcmods.sednium.com/",
+        "name": "Minecraft Mods Updater",
+        "description": "100% client-side Minecraft mod updater, dependency resolver, and modpack profile manager.",
+        "inLanguage": "en-US",
+        "publisher": {
+          "@type": "Organization",
+          "@id": "https://sednium.com/#organization",
+          "name": "Sednium",
+          "url": "https://sednium.com"
+        }
+      },
+      {
         "@type": "WebApplication",
         "@id": "https://mcmods.sednium.com/#webapp",
         "name": "Minecraft Mods Updater",
         "url": "https://mcmods.sednium.com/",
         "applicationCategory": "UtilityApplication",
         "operatingSystem": "Web Browser, Windows, macOS, Linux",
-        "browserRequirements": "Requires JavaScript. Requires HTML5.",
+        "browserRequirements": "Requires JavaScript and HTML5 Web Crypto API.",
+        "screenshot": "https://mcmods.sednium.com/og-image.png",
+        "license": "https://opensource.org/licenses/MIT",
+        "featureList": [
+          "100% client-side SHA-1 mod file hashing",
+          "Batch update detection via Modrinth API v2 and CurseForge",
+          "Two-phase missing dependency graph resolution",
+          "Modpack profiles with 1-click share URLs and JSON manifest export",
+          "Direct .minecraft/mods folder synchronization via File System Access API"
+        ],
         "offers": {
           "@type": "Offer",
           "price": "0",
@@ -78,11 +109,34 @@
         },
         "description": "Ultra-fast client-side tool to scan, update, and resolve dependencies for Minecraft mods across Fabric, NeoForge, Forge, and Quilt.",
         "publisher": {
-          "@type": "Organization",
-          "@id": "https://sednium.com/#organization",
-          "name": "Sednium",
-          "url": "https://sednium.com"
+          "@id": "https://sednium.com/#organization"
         }
+      },
+      {
+        "@type": "HowTo",
+        "@id": "https://mcmods.sednium.com/#howto",
+        "name": "How to Batch Update Minecraft Mods",
+        "description": "Scan your .minecraft/mods folder, resolve missing dependencies, and download updated mod JARs in three steps.",
+        "step": [
+          {
+            "@type": "HowToStep",
+            "position": 1,
+            "name": "Select Target Version & Loader",
+            "text": "Choose your Minecraft version (Release or Snapshot) and mod loader (Fabric, NeoForge, Forge, or Quilt) in the left sidebar."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 2,
+            "name": "Drop JAR Files or Link Mods Folder",
+            "text": "Drag and drop your .jar mod files or link your .minecraft/mods folder. SHA-1 hashes are computed locally in your browser."
+          },
+          {
+            "@type": "HowToStep",
+            "position": 3,
+            "name": "Resolve Dependencies & Sync Updates",
+            "text": "Review available updates, add any missing required libraries in one click, and download a ZIP bundle or sync directly to disk."
+          }
+        ]
       },
       {
         "@type": "FAQPage",
@@ -93,15 +147,15 @@
             "name": "How do I update Minecraft mods with this tool?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Simply drag and drop your .jar mod files or your entire .minecraft/mods folder onto the webpage. The updater will automatically calculate SHA-1 checksums, detect outdated mods via the Modrinth API, find missing dependencies, and allow you to download all updates with one click."
+              "text": "Drag and drop your .jar mod files or link your .minecraft/mods folder. The updater calculates SHA-1 checksums locally, detects outdated mods via the Modrinth API, flags missing dependencies, and lets you download all updates or sync them in one click."
             }
           },
           {
             "@type": "Question",
-            "name": "Does this tool upload my personal mod files?",
+            "name": "Does MC Mod Updater upload my personal mod files?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "No. All file hashing and scanning is performed 100% client-side inside your browser. Only cryptographic SHA-1 hashes and search queries are sent to public mod APIs."
+              "text": "No. All file hashing and scanning runs 100% client-side inside your browser. Only cryptographic SHA-1 hashes and mod search queries are sent to public mod APIs."
             }
           },
           {
@@ -109,7 +163,15 @@
             "name": "Which Minecraft mod loaders are supported?",
             "acceptedAnswer": {
               "@type": "Answer",
-              "text": "Minecraft Mods Updater fully supports Fabric, NeoForge, Forge, and Quilt across all Minecraft release and snapshot versions."
+              "text": "Minecraft Mods Updater supports Fabric, NeoForge, Forge, and Quilt across all Minecraft release and snapshot versions."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does missing dependency resolution work?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "After scanning your mods, the two-phase dependency graph checks required and incompatible libraries against every mod already in your pack and lets you add missing dependencies with one click."
             }
           }
         ]
@@ -164,7 +226,13 @@
   <noscript>
     <main style="padding: 2rem; max-width: 800px; margin: 0 auto; color: #fff; background: #09090b;">
       <h1>Minecraft Mods Updater — Batch Update &amp; Dependency Resolver</h1>
-      <p>The easiest, fastest way to update Minecraft mods. Automatically detect outdated mods, resolve dependencies, and download updates from Modrinth. Supports Fabric, Forge, NeoForge, &amp; Quilt.</p>
+      <p>Batch update Minecraft mods in seconds. Automatically detect outdated mods, resolve missing dependencies, and sync JARs from Modrinth. Supports Fabric, NeoForge, Forge, &amp; Quilt.</p>
+      <h2>How It Works</h2>
+      <ol>
+        <li>Select your target Minecraft version and mod loader.</li>
+        <li>Drop your .jar files or link your .minecraft/mods folder.</li>
+        <li>Resolve missing dependencies and download or sync updates in one click.</li>
+      </ol>
       <h2>Features</h2>
       <ul>
         <li>100% Client-side privacy &amp; instant SHA-1 hashing</li>

@@ -1,9 +1,19 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://mcmods.sednium.com/</loc>
-    <lastmod>2026-08-14</lastmod>
+    <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://mcmods.sednium.com/og-image.png</image:loc>
+      <image:title>Minecraft Mods Updater — Batch Update &amp; Dependency Resolver</image:title>
+      <image:caption>100% client-side Minecraft mod updater for Fabric, NeoForge, Forge, and Quilt.</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://mcmods.sednium.com/icon.svg</image:loc>
+      <image:title>MC Mod Updater Icon</image:title>
+    </image:image>
   </url>
 </urlset>

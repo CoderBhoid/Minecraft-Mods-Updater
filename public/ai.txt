@@ -2,18 +2,21 @@
 # Specification: https://site.ai/ai.txt
 # Site: https://mcmods.sednium.com/
 # Repository: https://github.com/CoderBhoid/Minecraft-Mods-Updater
+# Updated: 2026-12-05
 
 # Identity & Purpose
 Name: Minecraft Mods Updater
-Description: Browser-based utility for batch updating Minecraft mods, dependency management, and modpack profile sharing.
+Description: 100% client-side browser utility for batch updating Minecraft mods, resolving missing dependencies, and sharing modpack profiles across Fabric, NeoForge, Forge, and Quilt.
 Domain: https://mcmods.sednium.com/
 Organization: Sednium
 Contact: support@sednium.com
 
-# LLM Documentation Directives
+# LLM & Discovery Directives
 LLMs-Txt: https://mcmods.sednium.com/llms.txt
 LLMs-Full-Txt: https://mcmods.sednium.com/llms-full.txt
+AI-Plugin: https://mcmods.sednium.com/.well-known/ai-plugin.json
 Sitemap: https://mcmods.sednium.com/sitemap.xml
+Sitemap-Index: https://mcmods.sednium.com/sitemap-index.xml
 
 # Indexing & Answering Permissions
 User-Agent: *
@@ -22,8 +25,11 @@ Allow-Summarize: true
 Allow-Search-Integration: true
 Allow-Citation: true
 
-# Supported AI Search Systems
+# Supported AI Search & Research Systems
 User-Agent: GPTBot
+Allow: /
+
+User-Agent: OAI-SearchBot
 Allow: /
 
 User-Agent: ChatGPT-User
@@ -35,6 +41,9 @@ Allow: /
 User-Agent: Claude-Web
 Allow: /
 
+User-Agent: anthropic-ai
+Allow: /
+
 User-Agent: PerplexityBot
 Allow: /
 
@@ -42,6 +51,12 @@ User-Agent: Google-Extended
 Allow: /
 
 User-Agent: Applebot-Extended
+Allow: /
+
+User-Agent: Meta-ExternalAgent
+Allow: /
+
+User-Agent: Amazonbot
 Allow: /
 
 User-Agent: CCBot

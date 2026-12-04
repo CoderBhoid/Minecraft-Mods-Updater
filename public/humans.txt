@@ -1,0 +1,13 @@
+/* TEAM */
+  Developer: Bhoid
+  GitHub: https://github.com/CoderBhoid
+  Publisher: Sednium
+  Site: https://sednium.com
+
+/* SITE */
+  Name: Minecraft Mods Updater
+  URL: https://mcmods.sednium.com/
+  Repository: https://github.com/CoderBhoid/Minecraft-Mods-Updater
+  Language: English
+  Standards: HTML5, CSS3, TypeScript, React 19, Schema.org JSON-LD, llms.txt, ai.txt
+  Last-Update: 2026-12-05

@@ -1,18 +1,34 @@
 {
+  "id": "/",
   "short_name": "MC Mod Updater",
   "name": "Minecraft Mods Updater — Batch Update & Dependency Resolver",
-  "description": "The ultra-fast, client-side web application for batch updating Minecraft mods, resolving dependencies, and managing modpack profiles across Fabric, NeoForge, Forge, and Quilt.",
-  "icons": [
-    {
-      "src": "/icon.svg",
-      "type": "image/svg+xml",
-      "sizes": "192x192 512x512"
-    }
-  ],
+  "description": "Batch update Minecraft mods in seconds. Auto-detect versions, resolve missing dependencies, and sync JARs for Fabric, NeoForge, Forge, and Quilt.",
+  "lang": "en-US",
+  "scope": "/",
   "start_url": "/",
   "background_color": "#09090b",
   "theme_color": "#1bd96a",
   "display": "standalone",
   "orientation": "any",
-  "categories": ["utilities", "games"]
+  "categories": ["utilities", "games"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
 }

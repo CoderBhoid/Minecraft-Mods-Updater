@@ -351,9 +351,9 @@ const App: React.FC = () => {
             <div className="w-14 h-14 bg-zinc-900 rounded-2xl flex items-center justify-center mb-4 shadow-[0_0_35px_-10px_rgba(27,217,106,0.2)] ring-1 ring-[#1bd96a]/30">
               <Zap className="w-7 h-7 text-[#1bd96a] fill-current" />
             </div>
-            <h1 className="text-lg font-black tracking-tight text-white mb-1">
+            <div className="text-lg font-black tracking-tight text-white mb-1">
               Minecraft Mods Updater
-            </h1>
+            </div>
             <p className="text-zinc-400 text-xs leading-relaxed max-w-[240px]">
               Intelligent update detector, dependency graph resolver & bulk packager.
             </p>
@@ -533,6 +533,7 @@ const App: React.FC = () => {
             />
           ) : (
             <div className="p-6 md:p-10 max-w-7xl mx-auto w-full flex-1">
+              <h1 className="sr-only">Minecraft Mods Updater — Modpack Workspace</h1>
               {/* Batch Operation Progress Bar */}
               <ProgressBar progress={batchProgress} />
 
